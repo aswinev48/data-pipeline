@@ -1,0 +1,21 @@
+===== Pipeline started at Mon Mar 23 15:27:30 IST 2026 =====
+Creating virtual environment...
+Collecting pandas (from -r /home/aswin/data-pipeline/requirements.txt (line 1))
+  Using cached https://files.pythonhosted.org/packages/c3/e2/00cacecafbab071c787019f00ad84ca3185952f6bb9bca9550ed83870d4d/pandas-1.1.5-cp36-cp36m-manylinux1_x86_64.whl
+Collecting numpy>=1.15.4 (from pandas->-r /home/aswin/data-pipeline/requirements.txt (line 1))
+  Using cached https://files.pythonhosted.org/packages/45/b2/6c7545bb7a38754d63048c7696804a0d947328125d81bf12beaa692c3ae3/numpy-1.19.5-cp36-cp36m-manylinux1_x86_64.whl
+Collecting python-dateutil>=2.7.3 (from pandas->-r /home/aswin/data-pipeline/requirements.txt (line 1))
+  Using cached https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl
+Collecting pytz>=2017.2 (from pandas->-r /home/aswin/data-pipeline/requirements.txt (line 1))
+  Using cached https://files.pythonhosted.org/packages/10/99/781fe0c827be2742bcc775efefccb3b048a3a9c6ce9aec0cbf4a101677e5/pytz-2026.1.post1-py2.py3-none-any.whl
+Collecting six>=1.5 (from python-dateutil>=2.7.3->pandas->-r /home/aswin/data-pipeline/requirements.txt (line 1))
+  Using cached https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl
+Installing collected packages: numpy, six, python-dateutil, pytz, pandas
+Successfully installed numpy-1.19.5 pandas-1.1.5 python-dateutil-2.9.0.post0 pytz-2026.1.post1 six-1.17.0
+You are using pip version 9.0.3, however version 26.0.1 is available.
+You should consider upgrading via the 'pip install --upgrade pip' command.
+Downloading data...
+Processing data...
+2026-03-23 15:27:45,523 - INFO - Processing completed successfully
+===== Pipeline completed at Mon Mar 23 15:27:45 IST 2026 =====
+2026-03-23 15:29:10,534 - INFO - Processing completed successfully
